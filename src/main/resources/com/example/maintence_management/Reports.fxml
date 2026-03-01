@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.effect.InnerShadow?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="800.0" prefWidth="1379.0" style="-fx-background-color: white;" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.maintence_management.DashBoardController">
+    <Pane layoutX="-3.0" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="53.0" prefWidth="1383.0" style="-fx-background-color: #00A63E;">
+        <Button layoutX="1333.0" layoutY="11.0" minHeight="32.0" minWidth="35.0" mnemonicParsing="false" onAction="#handleExit" prefHeight="32.0" prefWidth="36.0" style="-fx-background-color: red;" text="Exit" textFill="WHITE">
+            <font>
+                <Font name="System Bold" size="11.0" />
+            </font>
+        </Button>
+        <Label layoutX="31.0" layoutY="11.0" prefHeight="32.0" prefWidth="486.0" text="Vehicle Service Center Management System" textFill="WHITE">
+            <font>
+                <Font name="System Bold" size="21.0" />
+            </font>
+        </Label>
+        <ImageView fitHeight="32.0" fitWidth="32.0" layoutX="1298.0" layoutY="11.0" pickOnBounds="true" preserveRatio="true">
+            <image>
+                <Image url="@../../../images/ee.png" />
+            </image>
+        </ImageView>
+    </Pane>
+    <AnchorPane layoutX="-3.0" layoutY="53.0" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="747.0" prefWidth="226.0" style="-fx-background-color: #f7f7f7;">
+        <Button layoutX="2.0" layoutY="116.0" mnemonicParsing="false" onAction="#Customers" onMouseEntered="#hoverOn" onMouseExited="#hoverOff" prefHeight="53.0" prefWidth="222.0" style="-fx-background-color: #5CE65C;" text="Customers">
+            <font>
+                <Font name="Arial Black" size="15.0" />
+            </font>
+        </Button>
+        <Button layoutX="6.0" layoutY="183.0" mnemonicParsing="false" onAction="#Vehicles" onMouseEntered="#hoverOn" onMouseExited="#hoverOff" prefHeight="54.0" prefWidth="219.0" style="-fx-background-color: #5CE65C;" text="Vehicles">
+            <font>
+                <Font name="Arial Black" size="15.0" />
+            </font>
+        </Button>
+        <Button layoutX="2.0" layoutY="320.0" mnemonicParsing="false" onAction="#Servicerecords" onMouseEntered="#hoverOn" onMouseExited="#hoverOff" prefHeight="53.0" prefWidth="222.0" style="-fx-background-color: #5CE65C;" text="     Service Records">
+            <font>
+                <Font name="Arial Black" size="15.0" />
+            </font>
+        </Button>
+        <Button layoutX="2.0" layoutY="389.0" mnemonicParsing="false" onAction="#payment" onMouseEntered="#hoverOn" onMouseExited="#hoverOff" prefHeight="54.0" prefWidth="222.0" style="-fx-background-color: #5CE65C;" text="      Billing &amp; Pyments">
+            <font>
+                <Font name="Arial Black" size="15.0" />
+            </font>
+        </Button>
+        <Button layoutX="2.0" layoutY="457.0" mnemonicParsing="false" onAction="#Reports" onMouseEntered="#hoverOn" onMouseExited="#hoverOff" prefHeight="54.0" prefWidth="222.0" style="-fx-background-color: #5CE65C;" text="Reports">
+            <font>
+                <Font name="Arial Black" size="15.0" />
+            </font>
+        </Button>
+        <Button layoutX="2.0" layoutY="250.0" mnemonicParsing="false" onAction="#Service" onMouseEntered="#hoverOn" onMouseExited="#hoverOff" prefHeight="54.0" prefWidth="222.0" style="-fx-background-color: #5CE65C;" text="Service">
+            <font>
+                <Font name="Arial Black" size="15.0" />
+            </font>
+        </Button>
+        <Pane prefHeight="747.0" prefWidth="6.0" style="-fx-background-color: #00A63E;" />
+        <ImageView fitHeight="218.0" fitWidth="247.0" layoutX="6.0" layoutY="515.0" pickOnBounds="true" preserveRatio="true">
+            <Image url="@../../../images/cars.png" />
+        </ImageView>
+        <ImageView fitHeight="32.0" fitWidth="61.0" layoutX="21.0" layoutY="127.0" pickOnBounds="true" preserveRatio="true">
+            <Image url="@../../../images/user.png" />
+        </ImageView>
+        <Pane layoutX="225.0" opacity="0.32" prefHeight="747.0" prefWidth="2.0" style="-fx-background-color: black;">
+            <effect>
+                <InnerShadow />
+            </effect>
+        </Pane>
+
+        <Button layoutX="6.0" layoutY="49.0" mnemonicParsing="false" onAction="#dashboard" onMouseEntered="#hoverOn" onMouseExited="#hoverOff" prefHeight="54.0" prefWidth="219.0" style="-fx-background-color: #5CE65C;" text="Dashboard">
+            <font>
+                <Font name="Arial Black" size="15.0" />
+            </font>
+        </Button>
+        <ImageView fitHeight="32.0" fitWidth="25.0" layoutX="25.0" layoutY="64.0" pickOnBounds="true" preserveRatio="true">
+            <Image url="@../../../images/Home.png" />
+        </ImageView>
+        <ImageView fitHeight="32.0" fitWidth="61.0" layoutX="21.0" layoutY="194.0" pickOnBounds="true" preserveRatio="true">
+            <Image url="@../../../images/caricon.png" />
+        </ImageView>
+        <ImageView fitHeight="32.0" fitWidth="61.0" layoutX="21.0" layoutY="261.0" pickOnBounds="true" preserveRatio="true">
+            <Image url="@../../../images/Services.png" />
+        </ImageView>
+        <ImageView fitHeight="32.0" fitWidth="61.0" layoutX="21.0" layoutY="331.0" pickOnBounds="true" preserveRatio="true">
+            <Image url="@../../../images/Documents.png" />
+        </ImageView>
+        <ImageView fitHeight="32.0" fitWidth="61.0" layoutX="9.0" layoutY="400.0" pickOnBounds="true" preserveRatio="true">
+            <Image url="@../../../images/payment.png" />
+        </ImageView>
+        <ImageView fitHeight="32.0" fitWidth="61.0" layoutX="21.0" layoutY="468.0" pickOnBounds="true" preserveRatio="true">
+            <Image url="@../../../images/Buissnesreports.png" />
+        </ImageView>
+    </AnchorPane>
+    <Label layoutX="254.0" layoutY="68.0" prefHeight="53.0" prefWidth="324.0" text="Reports">
+        <font>
+            <Font name="System Bold" size="25.0" />
+        </font>
+    </Label>
+    <Pane layoutX="632.0" layoutY="219.0" prefHeight="5.0" prefWidth="509.0" />
+    <AnchorPane layoutX="254.0" layoutY="138.0" prefHeight="275.0" prefWidth="509.0" style="-fx-border-color: #8e8787; -fx-border-radius: 3;">
+        <children>
+            <Line endX="430.0" layoutX="79.0" layoutY="44.0" startX="-79.0" />
+            <Label layoutX="19.0" layoutY="7.0" prefHeight="26.0" prefWidth="203.0" text="Monthly Summary">
+                <font>
+                    <Font name="System Bold" size="17.0" />
+                </font>
+            </Label>
+         <TextArea layoutX="3.0" layoutY="45.0" prefHeight="226.0" prefWidth="503.0" />
+        </children>
+    </AnchorPane>
+   <AnchorPane layoutX="811.0" layoutY="138.0" prefHeight="275.0" prefWidth="509.0" style="-fx-border-color: #8e8787; -fx-border-radius: 3;">
+      <children>
+         <Line endX="430.0" layoutX="79.0" layoutY="44.0" startX="-79.0" />
+         <Label layoutX="19.0" layoutY="7.0" prefHeight="26.0" prefWidth="203.0" text="Top Services">
+            <font>
+               <Font name="System Bold" size="17.0" />
+            </font>
+         </Label>
+         <TextArea layoutX="3.0" layoutY="45.0" prefHeight="226.0" prefWidth="503.0" />
+      </children>
+   </AnchorPane>
+   <AnchorPane layoutX="256.0" layoutY="448.0" prefHeight="196.0" prefWidth="1056.0" style="-fx-border-color: #8e8787; -fx-border-radius: 3;">
+      <children>
+         <Line endX="982.0" layoutX="79.0" layoutY="44.0" startX="-79.0" />
+         <Label layoutX="19.0" layoutY="7.0" prefHeight="26.0" prefWidth="203.0" text="Generate Reports">
+            <font>
+               <Font name="System Bold" size="17.0" />
+            </font>
+         </Label>
+         <ComboBox editable="true" layoutX="14.0" layoutY="78.0" prefHeight="39.0" prefWidth="293.0" promptText="Revenue Report" />
+         <ComboBox editable="true" layoutX="375.0" layoutY="78.0" prefHeight="39.0" prefWidth="293.0" promptText="02/01/2026" />
+         <ComboBox editable="true" layoutX="722.0" layoutY="78.0" prefHeight="39.0" prefWidth="293.0" promptText="02/20/2026" />
+         <Label layoutX="14.0" layoutY="51.0" prefHeight="26.0" prefWidth="110.0" text="Report Type:" />
+         <Label layoutX="375.0" layoutY="51.0" prefHeight="26.0" prefWidth="110.0" text="From Date:" />
+         <Label layoutX="722.0" layoutY="51.0" prefHeight="26.0" prefWidth="110.0" text="To Date:" />
+         <Label layoutX="107.0" layoutY="127.0" prefHeight="39.0" prefWidth="267.0" style="-fx-background-color: BLUE; -fx-background-radius: 6;" text="                  Generate PDF" textFill="WHITE">
+            <font>
+               <Font name="System Bold" size="16.0" />
+            </font>
+         </Label>
+         <Label layoutX="388.0" layoutY="127.0" prefHeight="39.0" prefWidth="267.0" style="-fx-background-color: #00A63E; -fx-border-radius: 6; -fx-background-radius: 6;" text="                    Export to Excel" textFill="WHITE">
+            <font>
+               <Font name="System Bold" size="15.0" />
+            </font>
+         </Label>
+         <Label layoutX="669.0" layoutY="127.0" prefHeight="39.0" prefWidth="267.0" style="-fx-background-color: BLUE; -fx-background-radius: 6;" text="                    Print Reports" textFill="WHITE">
+            <font>
+               <Font name="System Bold" size="15.0" />
+            </font>
+         </Label>
+      </children>
+   </AnchorPane>
+   <AnchorPane layoutX="254.0" layoutY="681.0" prefHeight="81.0" prefWidth="244.0" style="-fx-background-radius: 5; -fx-border-radius: 5; -fx-border-color: #8e8787;">
+      <children>
+         <ImageView fitHeight="39.0" fitWidth="47.0" layoutX="20.0" layoutY="22.0" pickOnBounds="true" preserveRatio="true">
+            <image>
+               <Image url="@../../../images/Dollarbag.png" />
+            </image>
+         </ImageView>
+         <Label layoutX="59.0" layoutY="8.0" prefHeight="26.0" prefWidth="110.0" text="Total Revenue" />
+         <TextField layoutX="71.0" layoutY="34.0" prefHeight="26.0" prefWidth="118.0">
+            <font>
+               <Font size="14.0" />
+            </font>
+         </TextField>
+      </children>
+   </AnchorPane>
+   <AnchorPane layoutX="533.0" layoutY="681.0" prefHeight="81.0" prefWidth="255.0" style="-fx-background-radius: 5; -fx-border-radius: 5; -fx-border-color: #8e8787;">
+      <children>
+         <ImageView fitHeight="39.0" fitWidth="47.0" layoutX="14.0" layoutY="21.0" pickOnBounds="true" preserveRatio="true">
+            <image>
+               <Image url="@../../../images/Combo.png" />
+            </image>
+         </ImageView>
+         <Label layoutX="66.0" layoutY="9.0" prefHeight="26.0" prefWidth="110.0" text="Total Services" />
+         <TextField layoutX="72.0" layoutY="33.0" prefHeight="26.0" prefWidth="118.0">
+            <font>
+               <Font size="14.0" />
+            </font>
+         </TextField>
+      </children>
+   </AnchorPane>
+   <AnchorPane layoutX="832.0" layoutY="681.0" prefHeight="81.0" prefWidth="255.0" style="-fx-background-radius: 5; -fx-border-radius: 5; -fx-border-color: #8e8787;">
+      <children>
+         <ImageView fitHeight="39.0" fitWidth="47.0" layoutX="18.0" layoutY="19.0" pickOnBounds="true" preserveRatio="true">
+            <image>
+               <Image url="@../../../images/Tidy.png" />
+            </image>
+         </ImageView>
+         <Label layoutX="57.0" layoutY="5.0" prefHeight="26.0" prefWidth="132.0" text="Avg. Revenue/Service" />
+         <TextField layoutX="68.0" layoutY="31.0" prefHeight="26.0" prefWidth="118.0">
+            <font>
+               <Font size="14.0" />
+            </font>
+         </TextField>
+      </children>
+   </AnchorPane>
+   <AnchorPane layoutX="1124.0" layoutY="681.0" prefHeight="81.0" prefWidth="211.0" style="-fx-background-radius: 5; -fx-border-radius: 5; -fx-border-color: #8e8787;">
+      <children>
+         <ImageView fitHeight="39.0" fitWidth="47.0" layoutX="22.0" layoutY="22.0" pickOnBounds="true" preserveRatio="true">
+            <image>
+               <Image url="@../../../images/D.png" />
+            </image>
+         </ImageView>
+         <Label layoutX="61.0" layoutY="8.0" prefHeight="26.0" prefWidth="110.0" text="Active Customers" />
+         <TextField layoutX="71.0" layoutY="29.0" prefHeight="26.0" prefWidth="118.0">
+            <font>
+               <Font size="14.0" />
+            </font>
+         </TextField>
+      </children>
+   </AnchorPane>
+</Pane>

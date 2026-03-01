@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.effect.InnerShadow?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="800.0" prefWidth="1379.0" style="-fx-background-color: white;" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.maintence_management.DashBoardController">
+    <Pane layoutX="-3.0" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="53.0" prefWidth="1383.0" style="-fx-background-color: #00A63E;">
+        <Button layoutX="1333.0" layoutY="11.0" minHeight="32.0" minWidth="35.0" mnemonicParsing="false" onAction="#handleExit" prefHeight="32.0" prefWidth="36.0" style="-fx-background-color: red;" text="Exit" textFill="WHITE">
+            <font>
+                <Font name="System Bold" size="11.0" />
+            </font>
+        </Button>
+        <Label layoutX="31.0" layoutY="11.0" prefHeight="32.0" prefWidth="486.0" text="Vehicle Service Center Management System" textFill="WHITE">
+            <font>
+                <Font name="System Bold" size="21.0" />
+            </font>
+        </Label>
+        <ImageView fitHeight="32.0" fitWidth="32.0" layoutX="1298.0" layoutY="11.0" pickOnBounds="true" preserveRatio="true">
+            <image>
+                <Image url="@../../../images/ee.png" />
+            </image>
+        </ImageView>
+    </Pane>
+    <AnchorPane layoutX="-3.0" layoutY="53.0" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="747.0" prefWidth="226.0" style="-fx-background-color: #f7f7f7;">
+        <Button layoutX="2.0" layoutY="116.0" mnemonicParsing="false" onAction="#Customers" onMouseEntered="#hoverOn" onMouseExited="#hoverOff" prefHeight="53.0" prefWidth="222.0" style="-fx-background-color: #5CE65C;" text="Customers">
+            <font>
+                <Font name="Arial Black" size="15.0" />
+            </font>
+        </Button>
+        <Button layoutX="6.0" layoutY="183.0" mnemonicParsing="false" onAction="#Vehicles" onMouseEntered="#hoverOn" onMouseExited="#hoverOff" prefHeight="54.0" prefWidth="219.0" style="-fx-background-color: #5CE65C;" text="Vehicles">
+            <font>
+                <Font name="Arial Black" size="15.0" />
+            </font>
+        </Button>
+        <Button layoutX="2.0" layoutY="320.0" mnemonicParsing="false" onAction="#Servicerecords" onMouseEntered="#hoverOn" onMouseExited="#hoverOff" prefHeight="53.0" prefWidth="222.0" style="-fx-background-color: #5CE65C;" text="     Service Records">
+            <font>
+                <Font name="Arial Black" size="15.0" />
+            </font>
+        </Button>
+        <Button layoutX="2.0" layoutY="389.0" mnemonicParsing="false" onAction="#payment" onMouseEntered="#hoverOn" onMouseExited="#hoverOff" prefHeight="54.0" prefWidth="222.0" style="-fx-background-color: #5CE65C;" text="      Billing &amp; Pyments">
+            <font>
+                <Font name="Arial Black" size="15.0" />
+            </font>
+        </Button>
+        <Button layoutX="2.0" layoutY="457.0" mnemonicParsing="false" onAction="#Reports" onMouseEntered="#hoverOn" onMouseExited="#hoverOff" prefHeight="54.0" prefWidth="222.0" style="-fx-background-color: #5CE65C;" text="Reports">
+            <font>
+                <Font name="Arial Black" size="15.0" />
+            </font>
+        </Button>
+        <Button layoutX="2.0" layoutY="250.0" mnemonicParsing="false" onAction="#Service" onMouseEntered="#hoverOn" onMouseExited="#hoverOff" prefHeight="54.0" prefWidth="222.0" style="-fx-background-color: #5CE65C;" text="Service">
+            <font>
+                <Font name="Arial Black" size="15.0" />
+            </font>
+        </Button>
+        <Pane prefHeight="747.0" prefWidth="6.0" style="-fx-background-color: #00A63E;" />
+        <ImageView fitHeight="218.0" fitWidth="247.0" layoutX="6.0" layoutY="515.0" pickOnBounds="true" preserveRatio="true">
+            <Image url="@../../../images/cars.png" />
+        </ImageView>
+        <ImageView fitHeight="32.0" fitWidth="61.0" layoutX="21.0" layoutY="127.0" pickOnBounds="true" preserveRatio="true">
+            <Image url="@../../../images/user.png" />
+        </ImageView>
+        <Pane layoutX="225.0" opacity="0.32" prefHeight="747.0" prefWidth="2.0" style="-fx-background-color: black;">
+            <effect>
+                <InnerShadow />
+            </effect>
+        </Pane>
+
+        <Button layoutX="6.0" layoutY="49.0" mnemonicParsing="false" onAction="#dashboard" onMouseEntered="#hoverOn" onMouseExited="#hoverOff" prefHeight="54.0" prefWidth="219.0" style="-fx-background-color: #5CE65C;" text="Dashboard">
+            <font>
+                <Font name="Arial Black" size="15.0" />
+            </font>
+        </Button>
+        <ImageView fitHeight="32.0" fitWidth="25.0" layoutX="25.0" layoutY="64.0" pickOnBounds="true" preserveRatio="true">
+            <Image url="@../../../images/Home.png" />
+        </ImageView>
+        <ImageView fitHeight="32.0" fitWidth="61.0" layoutX="21.0" layoutY="194.0" pickOnBounds="true" preserveRatio="true">
+            <Image url="@../../../images/caricon.png" />
+        </ImageView>
+        <ImageView fitHeight="32.0" fitWidth="61.0" layoutX="21.0" layoutY="261.0" pickOnBounds="true" preserveRatio="true">
+            <Image url="@../../../images/Services.png" />
+        </ImageView>
+        <ImageView fitHeight="32.0" fitWidth="61.0" layoutX="21.0" layoutY="331.0" pickOnBounds="true" preserveRatio="true">
+            <Image url="@../../../images/Documents.png" />
+        </ImageView>
+        <ImageView fitHeight="32.0" fitWidth="61.0" layoutX="9.0" layoutY="400.0" pickOnBounds="true" preserveRatio="true">
+            <Image url="@../../../images/payment.png" />
+        </ImageView>
+        <ImageView fitHeight="32.0" fitWidth="61.0" layoutX="21.0" layoutY="468.0" pickOnBounds="true" preserveRatio="true">
+            <Image url="@../../../images/Buissnesreports.png" />
+        </ImageView>
+    </AnchorPane>
+    <Label layoutX="254.0" layoutY="68.0" prefHeight="53.0" prefWidth="324.0" text="Customer Management">
+        <font>
+            <Font name="System Bold" size="25.0" />
+        </font>
+    </Label>
+    <AnchorPane layoutX="290.0" layoutY="138.0" prefHeight="525.0" prefWidth="511.0" style="-fx-background-color: WHITE; -fx-border-color: #b0b5b1;">
+        <children>
+            <Pane layoutY="43.0" prefHeight="5.0" prefWidth="509.0">
+                <children>
+                    <AnchorPane layoutX="-1.0" layoutY="-2.0" opacity="0.34" prefHeight="3.0" prefWidth="511.0" style="-fx-background-color: BLACK;" />
+                </children>
+            </Pane>
+            <Label layoutX="32.0" layoutY="9.0" prefHeight="26.0" prefWidth="175.0" text="Add New Customer">
+                <font>
+                    <Font name="System Bold" size="17.0" />
+                </font>
+            </Label>
+            <TextField layoutX="32.0" layoutY="90.0" prefHeight="39.0" prefWidth="424.0" promptText="Enter customer name " style="-fx-background-radius: 4;">
+            <font>
+               <Font size="15.0" />
+            </font></TextField>
+            <Label layoutX="32.0" layoutY="69.0" text="Customer Name: ">
+                <font>
+                    <Font name="System Bold" size="14.0" />
+                </font>
+            </Label>
+            <TextField layoutX="32.0" layoutY="173.0" prefHeight="39.0" prefWidth="424.0" promptText="Enter Contact number" style="-fx-background-radius: 4;">
+            <font>
+               <Font size="15.0" />
+            </font></TextField>
+            <Label layoutX="32.0" layoutY="152.0" text="Contact Number: ">
+                <font>
+                    <Font name="System Bold" size="14.0" />
+                </font>
+            </Label>
+            <TextField layoutX="32.0" layoutY="259.0" prefHeight="74.0" prefWidth="424.0" promptText="Enter address" style="-fx-background-radius: 4;">
+            <font>
+               <Font size="15.0" />
+            </font></TextField>
+            <Label layoutX="32.0" layoutY="238.0" text="Address: ">
+                <font>
+                    <Font name="System Bold" size="14.0" />
+                </font>
+            </Label>
+            <Button layoutX="48.0" layoutY="374.0" mnemonicParsing="false" prefHeight="39.0" prefWidth="195.0" style="-fx-background-color: #00A63E; -fx-text-fill: white;" text="+ Add">
+                <font>
+                    <Font name="System Bold" size="16.0" />
+                </font>
+            </Button>
+            <Button layoutX="256.0" layoutY="374.0" mnemonicParsing="false" prefHeight="39.0" prefWidth="195.0" style="-fx-background-color: blue; -fx-text-fill: white;" text="Update">
+                <font>
+                    <Font name="System Bold" size="16.0" />
+                </font>
+            </Button>
+            <Button layoutX="48.0" layoutY="425.0" mnemonicParsing="false" prefHeight="39.0" prefWidth="195.0" style="-fx-background-color: red; -fx-text-fill: white;" text="Delite">
+                <font>
+                    <Font name="System Bold" size="16.0" />
+                </font>
+            </Button>
+            <Button layoutX="256.0" layoutY="425.0" mnemonicParsing="false" prefHeight="39.0" prefWidth="195.0" style="-fx-background-color: #8d998f; -fx-text-fill: white;" text="Clear">
+                <font>
+                    <Font name="System Bold" size="16.0" />
+                </font>
+            </Button>
+        </children>
+    </AnchorPane>
+    <Pane layoutX="559.0" layoutY="95.0" prefHeight="5.0" prefWidth="167.0" />
+    <Pane layoutX="632.0" layoutY="219.0" prefHeight="5.0" prefWidth="509.0" />
+    <AnchorPane layoutX="829.0" layoutY="138.0" prefHeight="525.0" prefWidth="511.0" style="-fx-background-color: WHITE; -fx-border-color: #b0b5b1;">
+        <children>
+            <Pane layoutY="43.0" prefHeight="5.0" prefWidth="509.0">
+                <children>
+                    <AnchorPane layoutX="-1.0" layoutY="-2.0" opacity="0.34" prefHeight="3.0" prefWidth="511.0" style="-fx-background-color: BLACK;" />
+                </children>
+            </Pane>
+            <Label layoutX="32.0" layoutY="9.0" prefHeight="26.0" prefWidth="153.0" text="Customer List">
+                <font>
+                    <Font name="System Bold" size="17.0" />
+                </font>
+            </Label>
+            <TextArea layoutX="1.0" layoutY="43.0" prefHeight="451.0" prefWidth="509.0" style="-fx-background-color: white;" />
+        </children>
+    </AnchorPane>
+</Pane>
